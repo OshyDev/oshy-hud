@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Oshy HUD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="hud" id="hud" aria-label="Player status" aria-hidden="true">
+        <div class="hud__grid" aria-hidden="true"></div>
+        <header class="hud__header">
+            <div class="brand-mark" aria-hidden="true">
+                <span>O</span>
+                <i></i>
+            </div>
+            <div class="brand-copy">
+                <span class="brand-copy__eyebrow">FIELD SYSTEM <b>01</b></span>
+                <strong>OSHY<span> / </span>DEV</strong>
+            </div>
+            <div class="live-state"><span></span><b>ONLINE</b><small>STATUS LINK</small></div>
+        </header>
+
+        <section class="stat stat--health" aria-label="Health">
+            <div class="stat__body">
+                <div class="health-heading">
+                    <span class="health-kicker"><i></i> VITALS</span>
+                    <span class="health-number" id="health-value">100<span>%</span></span>
+                </div>
+                <div class="health-hearts" id="health-hearts" aria-hidden="true"></div>
+                <div class="health-caption"><span>HEALTH STATUS</span><span id="health-condition">OPTIMAL</span></div>
+            </div>
+        </section>
+
+        <section class="stat stat--armor" id="armor-stat" aria-label="Armor">
+            <div class="stat__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2.5 20 6v5.1c0 5.3-3.4 8.5-8 10.4-4.6-1.9-8-5.1-8-10.4V6l8-3.5Z"/><path class="icon-detail" d="M8.2 8.5h7.6M8.2 11.5h7.6M9.3 14.5h5.4"/></svg>
+            </div>
+            <div class="stat__body">
+                <div class="stat__topline"><span><b>PLATE CARRIER</b><small id="armor-state">NOT EQUIPPED</small></span><strong id="armor-value">0<span>%</span></strong></div>
+                <div class="meter"><div class="meter__fill" id="armor-fill"></div><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+        </section>
+
+        <footer class="hud__footer">
+            <div class="stamina-label"><span class="stamina-icon" aria-hidden="true">↯</span><span>STAMINA</span><strong id="stamina-value">100</strong></div>
+            <div class="stamina-meter"><div id="stamina-fill"></div></div>
+            <span class="credit"><b>OSHYDEV</b><span>HUD // 01</span></span>
+        </footer>
+        <span class="hud__edge" aria-hidden="true"></span>
+        <span class="hud__index" aria-hidden="true">OS-01</span>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
