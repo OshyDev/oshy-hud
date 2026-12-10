@@ -59,6 +59,9 @@ oshy-hud/
     └── app.js
 ```
 
+
+Coded by Oshy
+
 ## License
 
 No license has been specified for this project.
